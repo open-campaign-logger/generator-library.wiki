@@ -55,9 +55,9 @@ And if there are several tables in the tables property, there must be commas bet
 
 Each of the tables has the following properties:
 
-name: As already seen, the name property gives the table a name that can be used for calling that table and outputting the result.
+* **name**: As already seen, the name property gives the table a name that can be used for calling that table and outputting the result.
 
-entries: The entries property contains a list of the results that this table can produce. Each entry must be enclosed in quotation marks. There must be commas between each entry. (But not after the last entry.)
+* **entries**: The entries property contains a list of the results that this table can produce. Each entry must be enclosed in quotation marks. There must be commas between each entry. (But not after the last entry.)
 
 And because the entries property is a list of individual entries, JSON again requires that the list of entries must be surrounded with square brackets:
 

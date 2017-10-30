@@ -36,6 +36,9 @@ The following issues are not essential, but would help to create more polished c
 
 * **User-selectable input values**: Instead of complete randomization, the user could interactively select some parameters before rolling on the table. For example, users could select the theme before rolling on a random dungeon generator. 
 
+* **Modifiers to table rolls**: It could be useful to order table entries from "minor" to "major" - i.e. so that treasure tables, for example, would have the most common items first, and the most rare and valuable items last. This way it would be possible at a later stage to add modifiers to table "rolls". A modifier of, say, +10 would weigh the rarer end of the table and ensure that none of the cheapest trinkets would be generated. And vice versa for negative modifiers. (Minimum and maximum values should of course be capped to the lowest and highest values of the table, respectively.) See: https://github.com/open-campaign-logger/generator-library/issues/2 
+
+
 ## Wishful thinking 
 
 The following issues are something that could be useful directions to expand Campaign Logger later on, but there is no current need for them right now: 

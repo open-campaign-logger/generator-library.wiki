@@ -24,7 +24,7 @@ The following issues are not essential, but would help to create more polished c
 
 * **More text formatting options**: These would make the output more professional and make generators better suited for integrating into blogs. See: https://github.com/open-campaign-logger/generator-library/issues/16 
 
-  A really neat approach would be adding support for a limited subset of the plain old HTML formatting tags. Something like what the Qt framework is using: http://doc.qt.io/qt-4.8/richtext-html-subset.html 
+  A really neat approach would be adding support for a limited subset of the plain old HTML formatting tags. Something like what the Stack Exchange forums support : https://meta.stackexchange.com/questions/1777/what-html-tags-are-allowed-on-stack-exchange-sites
 
     - **Headings and subheading**: Like HTML H1, H2, etc. tags. These would be great in generators producing more output, such as a dungeon generator. 
 

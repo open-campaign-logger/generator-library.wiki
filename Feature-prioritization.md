@@ -102,6 +102,10 @@ The following issues are something that could be useful directions to expand Cam
 
 * **Linking external files**: It would be a big help for running games if a log entry could also contain a link to an external file, stored for example in a cloud service (like Dropbox, iCloud or Onedrive). (Support also for locally stored files would be even greater.) This could be used for showing an image of a location or an NPC, or playing sound effects or even theme music associated with a place or a character. 
 
+* **Tabbed log view**: The log user interface could have easily switchable tabs that would allow multiple views to the same log. 
+
+  Or failing that, perhaps direct links to notes that could be pinned into an easily modifiable list of favorites? (A bit like the favorites bar under the address field in many browsers.) 
+
 
 ## Wishful thinking 
 

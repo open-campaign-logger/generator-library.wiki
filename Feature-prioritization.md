@@ -108,7 +108,7 @@ The following issues are something that could be useful directions to expand Cam
 
 * **Linking external files**: It would be a big help for running games if a log entry could also contain a link to an external file, stored for example in a cloud service (like Dropbox, iCloud or Onedrive). Support also for locally stored files would be even greater! That way you could immediately find the right picture to show, or the sound effect or music to play for a location or an NPC. 
 
-* **Tabbed log view**: The log user interface could have easily switchable tabs that would allow multiple views to the same log. 
+* **Tabbed log view**: The log user interface could have easily switchable tabs that would allow multiple views to the same log. There could be a separate tab (or a dialog) for browsing through all of the generators, plus an option to dynamically add your favorites to the sidebar of the main Campaign Logger tab. 
 
   Or failing that, perhaps direct links to notes that could be pinned into an easily modifiable list of favorites? (A bit like the favorites bar under the address field in many browsers.) 
 

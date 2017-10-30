@@ -69,7 +69,11 @@ The following issues are not essential, but would help to create more polished c
 
 The following issues are something that could be useful directions to expand Campaign Logger later on, but there is no current need for them right now: 
 
-* **User-selectable input values**: Instead of complete randomization, the user could interactively select some parameters before rolling on the table. For example, users could select the theme before rolling on a random dungeon generator. 
+* **User-selectable input values**: Some situations can take a completely random result, but sometimes it would be good to be able to direct the random output towards the current needs and conditions. These cases would benefit from the user being able to interactively specify parameters for the table (like choosing an entry from a drop down menu) instead of selecting from long list of differently named tables modified for slightly different purposes. 
+
+  A simple example would be an inn generator. Before rolling on the table, the user could select the neighborhood (rich/poor/foreign district...), the size of the establishment, and maybe some other parameters as well. Another example would be the user selecting the theme before rolling on a random dungeon generator. Instead of a list of different tables for different combinations of these parameters, all of the options could be handle by the same table, with different starting parameters selected. 
+
+  Selecting parameters could be optional. If no parameters were specified, the table would use default parameter values (and if no defaults are specified, produce a completely random result with randomized parameters). 
 
 * **Partial reroll**: [TableSmith](http://www.mythosa.net/p/tablesmith.html) has a very handy and innovative feature: if the result is otherwise fine, but there is a single detail that does not fit well, one can click the less-than-perfect string to reroll just that one subresult, keeping the rest of the output intact. That would probably require a different way to present the output - instead of adding everything into a single result string, the result display would need to remember from which table each section was generated from. I'm not sure if that is feasible, but that's one thing I really like in TableSmith. See: https://github.com/open-campaign-logger/generator-library/issues/13 
 

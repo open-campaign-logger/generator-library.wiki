@@ -42,7 +42,7 @@ The following issues are not essential, but would help to create more polished c
 
     - **Text case**: *UPPER CASE*, *Title Case*, *Sentence case*, *lower case*. 
 
-    - **Articles**: *The*, *A(n)*. 
+    - **Articles**: *the*, *a(n)*. 
 
     - **Plural**: Just adding _s_ or _es_ should cover the vast majority of cases. An external natural language library (like [Compromise](http://compromise.cool/)) would probably be required to handle the special cases, if a close to perfect solution is wanted. 
 

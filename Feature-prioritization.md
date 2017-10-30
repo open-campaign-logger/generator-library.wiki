@@ -34,7 +34,7 @@ The following issues are not essential, but would help to create more polished c
 
     - **Articles**: *The*, *A(n)*. 
 
-    - **Plural**: Just adding _s_ or _es_ should cover the vast majority of cases. An external natural language library (like [Compromise](http://compromise.cool/)) would probably be required to handle the special cases, if a close to perfect solution is wanted.
+    - **Plural**: Just adding _s_ or _es_ should cover the vast majority of cases. An external natural language library (like [Compromise](http://compromise.cool/)) would probably be required to handle the special cases, if a close to perfect solution is wanted. 
 
 * **More text formatting options**: These would make the output more professional and make generators better suited for integrating into blogs. See: https://github.com/open-campaign-logger/generator-library/issues/16 
 
@@ -51,6 +51,8 @@ The following issues are not essential, but would help to create more polished c
 * **Non-repeated results**: A table call could use a special syntax to mark it non-repeatable. Then one random result would not be used again in the same `resultPattern`. (See the `selectUnique` and `consumableList` syntax in the [Perchance.org tutorial](https://perchance.org/tutorial) for examples of use cases.)
 
 * **Modifiers to table rolls**: It could be useful to order table entries from "minor" to "major" - i.e. so that treasure tables, for example, would have the most common items first, and the most rare and valuable items last. This way it would be possible at a later stage to add modifiers to table "rolls". A modifier of, say, +10 would weigh the rarer end of the table and ensure that none of the cheapest trinkets would be generated. And vice versa for negative modifiers. (Minimum and maximum values should of course be capped to the lowest and highest values of the table, respectively.) See: https://github.com/open-campaign-logger/generator-library/issues/2 
+
+* **Storing variables**: Storing a semi-permanent instance of the variables resulting from a table call (so that they can be reused in different contexts) could be really, really neat. For example usage, see the separately installable [createInstance](https://perchance.org/create-instance-plugin) plugin for Perchance. 
 
 
 ## Wishful thinking 

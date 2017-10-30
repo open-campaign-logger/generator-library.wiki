@@ -85,3 +85,7 @@ The following issues are something that could be useful directions to expand Cam
 
 * **Linking external files**: It would be a big help for running games if a log entry could also contain a link to an external file, stored for example in a cloud service (like Dropbox, iCloud or Onedrive). (Support also for locally stored files would be even greater.) This could be used for showing an image of a location or an NPC, or playing sound effects or even theme music associated with a place or a character. 
 
+
+## Wishful thinking 
+
+* **Tooltip support** 

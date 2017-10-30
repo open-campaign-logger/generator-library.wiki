@@ -21,7 +21,9 @@ Lack of the following functionality is stalling the development of generators th
 
       Some basic math operations (at least addition and subtracting) would allow table rolls to change the situation and for example number the rooms of a generated dungeon. 
 
-    - **Testing variables**: Testing the values of string and numerical valuables would allow decision-making and branching in the generators. For example if a character's `wealth` value is less than `3`, their clothing would be rolled from the `poor` table. 
+    - **Evaluating variables**: Testing the values of string and numerical valuables would allow decision-making and branching in the generators. For example if a character's `wealth` value is less than `3`, their clothing would be rolled from the `poor` table. 
+
+      Similarly for strings, the generator could test for example if the value of the `species` variable is, say, `human` and if true, call the specified table. 
 
 
 ## Nice to have 

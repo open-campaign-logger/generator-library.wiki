@@ -73,6 +73,8 @@ The following issues are something that could be useful directions to expand Cam
 
 * **Partial reroll**: [TableSmith](http://www.mythosa.net/p/tablesmith.html) has a very handy and innovative feature: if the result is otherwise fine, but there is a single detail that does not fit well, one can click the less-than-perfect string to reroll just that one subresult, keeping the rest of the output intact. That would probably require a different way to present the output - instead of adding everything into a single result string, the result display would need to remember from which table each section was generated from. I'm not sure if that is feasible, but that's one thing I really like in TableSmith. See: https://github.com/open-campaign-logger/generator-library/issues/13 
 
+* **Table debugger**: One option to help with complex table development would be some kind of a debugging tool that would notice calls to non-existing tables and vice versa, and perhaps also output a "table of contents" for the generator as well. This is of course a bit of a luxury feature and separate from the core Campaign Logger functionality, but would also make an easily outsourced task for a keen developer. 
+
 * **Table converters**: Some gamers have invested years of work creating random tables using some of the previously available tools. If Campaign Logger offered a tool for converting these tables (at least partially) to the CL syntax, this would make it easier to transfer from old tools into CL. See: https://github.com/open-campaign-logger/generator-library/issues/3 
 
   Probably the most useful formats to support would be [TableSmith](http://www.mythosa.net/p/tablesmith.html), [Perchance](https://perchance.org/), [Abulafia](http://www.random-generator.com/) and [TableMaster](http://wintertreeredux.com/). For most generator software the basic syntax is quite simple, although some have advanced features (such as the TableSmith data sets and Perchance visual plugins) that would be hard if not impossible to bring in. But in most cases just converting basic tables would probably be enough. 
@@ -88,7 +90,7 @@ The following issues are something that could be useful directions to expand Cam
 
 ## Wishful thinking 
 
-* **Tooltip support for generator results**: The running text could be descriptive and floating tooltips could contain game mechanics or additional info - like footnotes. 
+* **Tooltip support**: The log entry running text could be descriptive and floating tooltips could contain game mechanics or additional info - like footnotes. 
 
 * **Shell integration**: One feature suggestion for the PC and Mac apps would be shell integration: When you have text selected and click the right mouse button, one popup menu option would be creating a Campaign Logger note. This would add a new log entry in the last opened/default campaign, containing the selected text. I could see that being handy when doing research for the campaign, or looking for inspiration. See: https://github.com/open-campaign-logger/generator-library/issues/23 
 

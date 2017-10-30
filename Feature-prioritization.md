@@ -22,7 +22,9 @@ Lack of the following functionality is stalling the development of generators th
 
 The following issues are not essential, but would help to create more polished content: 
 
-* **More text formatting options**: These would make the output more professional and make generators better suited for integrating into blogs. A really neat approach would be adding support for a limited subset of the plain old HTML formatting tags. See: https://github.com/open-campaign-logger/generator-library/issues/16 
+* **More text formatting options**: These would make the output more professional and make generators better suited for integrating into blogs. See: https://github.com/open-campaign-logger/generator-library/issues/16 
+
+  A really neat approach would be adding support for a limited subset of the plain old HTML formatting tags. Something like what the Qt framework is using: http://doc.qt.io/qt-4.8/richtext-html-subset.html 
 
     - **Headings and subheading**: Like HTML H1, H2, etc. tags. These would be great in generators producing more output, such as a dungeon generator. 
 

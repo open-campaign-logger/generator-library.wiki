@@ -88,4 +88,8 @@ The following issues are something that could be useful directions to expand Cam
 
 ## Wishful thinking 
 
-* **Tooltip support** 
+* **Tooltip support for generator results**: The running text could be descriptive and floating tooltips could contain game mechanics or additional info - like footnotes. 
+
+* **Shell integration**: One feature suggestion for the PC and Mac apps would be shell integration: When you have text selected and click the right mouse button, one popup menu option would be creating a Campaign Logger note. This would add a new log entry in the last opened/default campaign, containing the selected text. I could see that being handy when doing research for the campaign, or looking for inspiration. See: https://github.com/open-campaign-logger/generator-library/issues/23 
+
+

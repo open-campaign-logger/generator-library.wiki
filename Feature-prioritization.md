@@ -5,13 +5,18 @@ This page contains a feature wishlist for the Campaign Logger generator roadmap.
 
 Lack of the following functionality is stalling the development of generators in demand: 
 
-* variable support: 
-** preserving variable values in inter-file calls 
+* **Variable support**: Lacking variable support feels like the most limiting factor for generator creation. 
+    - preserving variable values in inter-file calls 
 
 
 ## Nice to have 
 
+The following issues are not essential, but would help to create more polished content: 
+
 * More text formatting options. These would make the output more professional and make generators better suited for blogs. 
 
 
-## Cosmetic 
+## Wishful thinking 
+
+The following issues are something that could be useful directions to expand Campaign Logger later on, but there is no current need for them right now: 
+

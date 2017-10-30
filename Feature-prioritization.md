@@ -79,6 +79,8 @@ The following issues are something that could be useful directions to expand Cam
 
 * **Partial reroll**: [TableSmith](http://www.mythosa.net/p/tablesmith.html) has a very handy and innovative feature: if the result is otherwise fine, but there is a single detail that does not fit well, one can click the less-than-perfect string to reroll just that one subresult, keeping the rest of the output intact. That would probably require a different way to present the output - instead of adding everything into a single result string, the result display would need to remember from which table each section was generated from. I'm not sure if that is feasible, but that's one thing I really like in TableSmith. See: https://github.com/open-campaign-logger/generator-library/issues/13 
 
+  The user interface for this could be implemented also in a different way: by allowing the user to lock a result section that will stay unchanged when the table is rerolled. For an example, see this Perchance plugin: https://perchance.org/lockable-list-plugin-example-2#edit 
+
 * **Table debugger**: There are many good tools for JSON syntax checking (I myself am using the free Atom editor with JSON extensions), but sometimes it would be nice to be able to check the sanity of the logic used in complex tables. Just some simple checks could go a long way:
 
     - **Calls to nonexistent tables**: Are there table calls with no corresponding tables found (currently this just prints out the `{table call}` as text and can sometimes be hard to spot). 

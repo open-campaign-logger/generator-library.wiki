@@ -91,6 +91,10 @@ The following issues are something that could be useful directions to expand Cam
 
     This is of course a bit of a luxury feature and separate from the core Campaign Logger functionality, but would also make an easily outsourced task for a keen developer. 
 
+* **Load button for generators**: The logger user interface could also have Load button for generators in addition to the text field for pasting the JSON lines? Selecting (multiple?) files from a Load dialog would be much faster than copying the file contents manually, one at a time. 
+
+  (This would probably benefit from another way to remove an installed generator as well?)
+
 * **Table converters**: Some gamers have invested years of work creating random tables using some of the previously available tools. If Campaign Logger offered a tool for converting these tables (at least partially) to the CL syntax, this would make it easier to transfer from old tools into CL. See: https://github.com/open-campaign-logger/generator-library/issues/3 
 
   Probably the most useful formats to support would be [TableSmith](http://www.mythosa.net/p/tablesmith.html), [Perchance](https://perchance.org/), [Abulafia](http://www.random-generator.com/) and [TableMaster](http://wintertreeredux.com/). For most generator software the basic syntax is quite simple, although some have advanced features (such as the TableSmith data sets and Perchance visual plugins) that would be hard if not impossible to bring in. But in most cases just converting basic tables would probably be enough. 

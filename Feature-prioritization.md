@@ -75,13 +75,20 @@ The following issues are something that could be useful directions to expand Cam
 
 * **Table debugger**: One option to help with complex table development would be some kind of a debugging tool that would notice calls to non-existing tables and vice versa, and perhaps also output a "table of contents" for the generator as well. This is of course a bit of a luxury feature and separate from the core Campaign Logger functionality, but would also make an easily outsourced task for a keen developer. 
 
+   There of course are many good tools for JSON syntax checking (I myself am using the free Atom editor with JSON extensions), but sometimes it would be nice to be able to check the sanity of the logic used in complex tables. Just some simple checks could go a long way:
+
+    - **Calls to nonexistent tables**: Are there table calls with no corresponding tables found (currently this just prints out the `{table call}` as text and can sometimes be hard to spot). 
+
+    - **Tables that are never called**: And the opposite could also be helpful: Are there tables that are never called? (Although these can be intentional too.) 
+
+    - **Table of contents**: When analyzing a complex table, it would be useful to be able to produce a 'table of contents' listing all the tables in the generator. 
+
 * **Table converters**: Some gamers have invested years of work creating random tables using some of the previously available tools. If Campaign Logger offered a tool for converting these tables (at least partially) to the CL syntax, this would make it easier to transfer from old tools into CL. See: https://github.com/open-campaign-logger/generator-library/issues/3 
 
   Probably the most useful formats to support would be [TableSmith](http://www.mythosa.net/p/tablesmith.html), [Perchance](https://perchance.org/), [Abulafia](http://www.random-generator.com/) and [TableMaster](http://wintertreeredux.com/). For most generator software the basic syntax is quite simple, although some have advanced features (such as the TableSmith data sets and Perchance visual plugins) that would be hard if not impossible to bring in. But in most cases just converting basic tables would probably be enough. 
 
 
 # Logger wishlist 
-
 
 ## Nice to have 
 

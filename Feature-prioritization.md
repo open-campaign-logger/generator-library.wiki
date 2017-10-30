@@ -1,3 +1,5 @@
+# Generator Wishlist 
+
 This page contains a feature wishlist for the Campaign Logger generator road map. The feature suggestions are ordered starting from the most important and proceeding towards the most trivial. 
 
 
@@ -70,4 +72,12 @@ The following issues are something that could be useful directions to expand Cam
 * **Table converters**: Some gamers have invested years of work creating random tables using some of the previously available tools. If Campaign Logger offered a tool for converting these tables (at least partially) to the CL syntax, this would make it easier to transfer from old tools into CL. See: https://github.com/open-campaign-logger/generator-library/issues/3 
 
   Probably the most useful formats to support would be [TableSmith](http://www.mythosa.net/p/tablesmith.html), [Perchance](https://perchance.org/), [Abulafia](http://www.random-generator.com/) and [TableMaster](http://wintertreeredux.com/). For most generator software the basic syntax is quite simple, although some have advanced features (such as the TableSmith data sets and Perchance visual plugins) that would be hard if not impossible to bring in. But in most cases just converting basic tables would probably be enough. 
+
+
+# Logger wishlist 
+
+
+## Nice to have 
+
+* **Linking external files**: It would be a big help for running games if a log entry could also contain a link to an external file, stored for example in a cloud service (like Dropbox, iCloud or Onedrive). (Support also for locally stored files would be even greater.) This could be used for showing an image of a location or an NPC, or playing sound effects or even theme music associated with a place or a character. 
 

@@ -5,8 +5,8 @@ This page contains a feature wishlist for the Campaign Logger generator roadmap.
 
 Lack of the following functionality is stalling the development of generators in demand: 
 
-* **Variable support**: Lacking variable support feels like the most limiting factor for generator creation. 
-    - preserving variable values in inter-file calls 
+* **Variable support**: Lacking variable support prevents creation of more advanced generators. 
+    - preserving variable values in inter-file calls: https://github.com/open-campaign-logger/generator-library/issues/18 
 
 
 ## Nice to have 

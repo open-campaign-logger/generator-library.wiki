@@ -1,4 +1,4 @@
-This page contains a feature wishlist for the Campaign Logger generator roadmap. 
+This page contains a feature wishlist for the Campaign Logger generator roadmap. The feature suggestions are ordered starting from the most important and proceeding towards the most trivial. 
 
 
 ## Critical
@@ -42,4 +42,8 @@ The following issues are not essential, but would help to create more polished c
 ## Wishful thinking 
 
 The following issues are something that could be useful directions to expand Campaign Logger later on, but there is no current need for them right now: 
+
+* **Table converters**: Some gamers have invested years of work creating random tables using some of the previously available tools. If Campaign Logger offered a tool for converting these tables (at least partially) to the CL syntax, this would make it easier to transfer from old tools into CL. See: https://github.com/open-campaign-logger/generator-library/issues/3 
+
+  Probably the most useful formats to support would be TableSmith, Perchance, Abulafia and TableMaster. For most generator software the basic syntax is quite simple, although some have advanced features (such as the TableSmith data sets and Perchance visual plugins) that would be hard if not impossible to bring in. But in most cases just converting basic tables would probably be enough. 
 

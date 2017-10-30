@@ -27,6 +27,8 @@ Lack of the following functionality is stalling the development of generators th
 
       Similarly for strings, the generator could test for example if the value of the `species` variable is, say, `human` and if true, call the specified table. 
 
+    - **Storing dice rolls into numerical variables**: Some numerical variables could be set based on dice rolls. Classic use cases would be character and treasure value generation. 
+
     - **Concatenating string variables**: Many of my generators contain terms that may not be familiar to the reader, or otherwise would benefit from a bit longer explanation. For now I have included the explanations in parenthesis (like this), but with longer generator output this can become cumbersome (as one might expect) especially if multiple explanations are included (in the same `resultPattern`) (like this).
 
       One solution is to use a footnote property that results requiring an explanation will write to. But in order to be useful, the system would need to be able to add to the already existing variable instead of overwriting it. concatenated strings could also be useful for example when generating lists of items or persons that could be later repeated in a different context.

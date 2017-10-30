@@ -7,7 +7,7 @@ This page contains a feature wishlist for the Campaign Logger generator road map
 
 Lack of the following functionality is stalling the development of generators that are planned to be released in the near future: 
 
-* **Extended variable support**: Lacking variable support prevents creation of more advanced generators. These different approaches would work well together, but support for even one approach would help a lot. 
+* **Extended variable support**: Lacking variable support prevents creation of more advanced generators. These different approaches would work well together, but support for even one approach would help a lot. From the most crucial to the least important, my variable wishlist is as follows: 
 
     - **Preserving variable values in inter-file calls**: Make variables work between files so that the variable values are carried over when external tables from other files are used. So that I could set a value in one generator, call another generator, and could then read that variable value in the called generator. See: https://github.com/open-campaign-logger/generator-library/issues/18 
 

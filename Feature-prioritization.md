@@ -13,9 +13,9 @@ Lack of the following functionality is stalling the development of generators th
 
       One approach could be supporting both local (1 file only) and global (inter-file) variables. 
 
-    - **Variable values specifying which table to call**: Another approach would be using a variable value as the name of the table to call. For example, I could start the generator by setting a theme. Let’s say the theme is randomized to be _snake cult temple_. This would be stored in the `theme` variable. The generator would then use that variable value as the name of a table to call. 
+    - **Variable values specifying which table to call**: Another approach would be using a variable value as the name of the table to call. For example, I could start the generator by setting a motif. Let’s say the motif is randomized to be _snake cult temple_. This would be stored in the `motif` variable. The generator would then use that variable value as the name of a table to call. 
 
-      Something like: `The villain is {%theme%#villain}` and `There is a {%theme%#trap}`. (Never mind the wrong syntax.) And just to clarify, the `%theme%` tables would be separate JSON files containing cliched elements fitting the theme, such as the villain, types of traps, decor and atmosphere details, etc.
+      Something like: `The villain is {%motif%#villain}` and `There is a {%motif%#trap}`. (Never mind the wrong syntax.) And just to clarify, the `%motif%` tables would be separate JSON files containing cliched elements fitting the motif, such as the villain, types of traps, decor and atmosphere details, etc.
 
     - **Evaluating variables**: Yet another option could be evaluating the variable, so that a returned value like `{table call}` would be treated just as it was regular input. If the read variable value contains a table call, the call would be made normally, instead of just returning a string containing the table call syntax. 
 
@@ -73,7 +73,7 @@ The following issues are something that could be useful directions to expand Cam
 
 * **User-selectable input values**: Some situations can take a completely random result, but sometimes it would be good to be able to direct the random output towards the current needs and conditions. These cases would benefit from the user being able to interactively specify parameters for the table (like choosing an entry from a drop down menu) instead of selecting from long list of differently named tables modified for slightly different purposes. 
 
-  A simple example would be an inn generator. Before rolling on the table, the user could select the neighborhood (rich/poor/foreign district...), the size of the establishment, and maybe some other parameters as well. A typical use case could be something like the classic treasure table, where you first select the hoard type and then roll. Another example would be the user selecting the theme before rolling on a random dungeon generator. Instead of a list of different tables for different combinations of these parameters, all of the options could be handle by the same table, with different starting parameters selected. 
+  A simple example would be an inn generator. Before rolling on the table, the user could select the neighborhood (rich/poor/foreign district...), the size of the establishment, and maybe some other parameters as well. A typical use case could be something like the classic treasure table, where you first select the hoard type and then roll. Another example would be the user selecting the motif before rolling on a random dungeon generator. Instead of a list of different tables for different combinations of these parameters, all of the options could be handle by the same table, with different starting parameters selected. 
 
   Selecting parameters could be optional. If no parameters were specified, the table would use default parameter values (and if no defaults are specified, produce a completely random result with randomized parameters). 
 

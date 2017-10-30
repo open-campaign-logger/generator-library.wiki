@@ -113,7 +113,11 @@ The following issues are something that could be useful directions to expand Cam
 
 ## Wishful thinking 
 
-* **Tooltip support**: The log entry running text could be descriptive and floating tooltips could contain game mechanics or additional info - like footnotes. 
+* **Tooltip support**: Sometimes it would be nice to have the table include additional information without breaking the flow of the generated text. This could be done with text formatted as a footnote - a string that is not normally output, but contained in an [inline HTML element](https://www.w3schools.com/css/css_tooltip.asp) that is displayed only when one places the cursor on top of the associated text. The log entry running text could be descriptive and floating tooltips could contain game mechanics or additional info - just like traditional footnotes. 
+
+  Simple use case: Some generators may use obscure words that would benefit from a translation. For example my Viking name generator uses Old Norse bynames. Currently I have enclosed the translation in parenthesis: Skarði ('Hare-lip'). But this gets cumbersome when repeated several times. 
+
+  A more complex use case: An NPC generator could produce a lot of useful information (such as stats or other additional details) that is not always practical to show as a part of the running text description - especially if that information would be repeated multiple times. 
 
 * **Shell integration**: One feature suggestion for the PC and Mac apps would be shell integration: When you have text selected and click the right mouse button, one popup menu option would be creating a Campaign Logger note. This would add a new log entry in the last opened/default campaign, containing the selected text. I could see that being handy when doing research for the campaign, or looking for inspiration. See: https://github.com/open-campaign-logger/generator-library/issues/23 
 

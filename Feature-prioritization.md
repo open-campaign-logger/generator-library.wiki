@@ -32,6 +32,8 @@ The following issues are not essential, but would help to create more polished c
 
     - **Different text sizes**: Especially stat blocks and footnotes would more useful if could be presented using a smaller text size. Similarly output summaries (ingresses) could use a bigger text size. Five text sizes would probably be enough (smallest, smaller, normal, bigger, biggest). 
 
+    - **Horizontal line**: The HTML \<hr> tag: <hr> This would be useful for separating sections from each other in long generator output. 
+
 * **User-selectable input values**: Instead of complete randomization, the user could interactively select some parameters before rolling on the table. For example, users could select the theme before rolling on a random dungeon generator. 
 
 ## Wishful thinking 

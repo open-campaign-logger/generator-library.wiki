@@ -119,6 +119,8 @@ The following issues are something that could be useful directions to expand Cam
 
   A more complex use case: An NPC generator could produce a lot of useful information (such as stats or other additional details) that is not always practical to show as a part of the running text description - especially if that information would be repeated multiple times. 
 
+  Just to present a more concrete use case for tooltips, Perchance has recently implemented this functionality, and their [example table](https://perchance.org/tooltip-plugin-example) - damn it's nice... :) 
+
 * **Shell integration**: One feature suggestion for the PC and Mac apps would be shell integration: When you have text selected and click the right mouse button, one popup menu option would be creating a Campaign Logger note. This would add a new log entry in the last opened/default campaign, containing the selected text. I could see that being handy when doing research for the campaign, or looking for inspiration. See: https://github.com/open-campaign-logger/generator-library/issues/23 
 
 

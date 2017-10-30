@@ -38,6 +38,8 @@ The following issues are not essential, but would help to create more polished c
 
     - **Plural**: Just adding _s_ or _es_ should cover the vast majority of cases. An external natural language library (like [Compromise](http://compromise.cool/)) would probably be required to handle the special cases, if a close to perfect solution is wanted. 
 
+    - **Genitive**: Appending either `’s` or `’` to the result, depending on if the last character is `s`. Here's a brief explanation from the MediaWiki-based random generator Abulafia: http://www.random-generator.com/index.php?title=Template:Possessive
+
 * **More text formatting options**: These would make the output more professional and make generators better suited for integrating into blogs. See: https://github.com/open-campaign-logger/generator-library/issues/16 
 
   A really neat approach would be adding support for a limited subset of the plain old HTML formatting tags. Something like what the Stack Exchange forums support : https://meta.stackexchange.com/questions/1777/what-html-tags-are-allowed-on-stack-exchange-sites

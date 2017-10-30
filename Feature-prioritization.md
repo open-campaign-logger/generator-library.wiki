@@ -9,7 +9,7 @@ Lack of the following functionality is stalling the development of generators th
 
     - **Preserving variable values in inter-file calls**: Make variables work between files so that the variable values are carried over when external tables from other files are used. So that I could set a value in one generator, call another generator, and could then read that variable value in the called generator. See: https://github.com/open-campaign-logger/generator-library/issues/18 
 
-    - **Variable values specifying which table to call**: Another approach would be using a variable value as the name of the table to call. For example, I could start the generator by setting a theme. Let’s say the theme is randomized to be ”snake cult temple”. This would be stored in the ’theme’ variable. The generator would then use that variable value as the name of a table to call. 
+    - **Variable values specifying which table to call**: Another approach would be using a variable value as the name of the table to call. For example, I could start the generator by setting a theme. Let’s say the theme is randomized to be ”snake cult temple”. This would be stored in the ’theme’ variable. The generator would then use that variable value as the name of a table to call. Something like: "The villain is {%theme%#villain}" and ”There is a {%theme%#trap}. (Never mind the wrong syntax.)
 
     - **Evaluation variables**: Yet another option could be evaluating the variable, so that a returned value like "{table call}" would be treated just as it was regular input. So that if the read variable contains a table call, the call would be made normally, instead of returning a string containing the table call syntax. 
 
@@ -18,8 +18,9 @@ Lack of the following functionality is stalling the development of generators th
 
 The following issues are not essential, but would help to create more polished content: 
 
-* More text formatting options. These would make the output more professional and make generators better suited for blogs. 
+* **More text formatting options**: These would make the output more professional and make generators better suited for Userblogs. 
 
+* **User-selectable input values**: Instead of complete randomization, the user could interactively select some parameters before rolling on the table. For example, users could select the theme before rolling on a random dungeon generator. 
 
 ## Wishful thinking 
 

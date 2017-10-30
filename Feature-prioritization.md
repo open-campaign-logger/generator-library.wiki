@@ -13,7 +13,7 @@ Lack of the following functionality is stalling the development of generators th
 
     - **Variable values specifying which table to call**: Another approach would be using a variable value as the name of the table to call. For example, I could start the generator by setting a theme. Let’s say the theme is randomized to be ”snake cult temple”. This would be stored in the ’theme’ variable. The generator would then use that variable value as the name of a table to call. 
 
-      Something like: "The villain is {%theme%#villain}" and ”There is a {%theme%#trap}. (Never mind the wrong syntax.) And just to clarify, the %theme% tables would be separate JSON files containing cliched elements fitting the theme, such as the villain, types of traps, decor and atmosphere details, etc.
+      Something like: `The villain is {%theme%#villain}` and `There is a {%theme%#trap}`. (Never mind the wrong syntax.) And just to clarify, the `%theme%` tables would be separate JSON files containing cliched elements fitting the theme, such as the villain, types of traps, decor and atmosphere details, etc.
 
     - **Evaluating variables**: Yet another option could be evaluating the variable, so that a returned value like "{table call}" would be treated just as it was regular input. If the read variable value contains a table call, the call would be made normally, instead of just returning a string containing the table call syntax. 
 
@@ -40,7 +40,9 @@ The following issues are not essential, but would help to create more polished c
 
     - **Different text sizes**: Especially stat blocks and footnotes would more useful if could be presented using a smaller text size. Similarly output summaries (ingresses) could use a bigger text size. Five text sizes would probably be enough (smallest, smaller, normal, bigger, biggest). 
 
-    - **Horizontal line**: The HTML \<hr> tag: <hr> This would be useful for separating sections from each other in long generator output. 
+    - **Horizontal line**: The HTML `<hr>` tag: <hr> This would be useful for separating sections from each other in long generator output. 
+
+* **Non-repeated results**: A table call could use a special syntax to mark it non-repeatable. Then one random result would not be used again in the same `resultPattern`. (See the `selectUnique` and `consumableList` syntax in the [Perchance.org tutorial](https://perchance.org/tutorial) for examples of use cases.)
 
 * **Modifiers to table rolls**: It could be useful to order table entries from "minor" to "major" - i.e. so that treasure tables, for example, would have the most common items first, and the most rare and valuable items last. This way it would be possible at a later stage to add modifiers to table "rolls". A modifier of, say, +10 would weigh the rarer end of the table and ensure that none of the cheapest trinkets would be generated. And vice versa for negative modifiers. (Minimum and maximum values should of course be capped to the lowest and highest values of the table, respectively.) See: https://github.com/open-campaign-logger/generator-library/issues/2 
 

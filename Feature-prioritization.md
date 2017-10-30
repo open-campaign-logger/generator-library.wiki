@@ -1,4 +1,4 @@
-This page contains a feature wishlist for the Campaign Logger generator roadmap. The feature suggestions are ordered starting from the most important and proceeding towards the most trivial. 
+This page contains a feature wishlist for the Campaign Logger generator road map. The feature suggestions are ordered starting from the most important and proceeding towards the most trivial. 
 
 
 ## Critical
@@ -11,11 +11,11 @@ Lack of the following functionality is stalling the development of generators th
 
       One approach could be supporting both local (1 file only) and global (inter-file) variables. 
 
-    - **Variable values specifying which table to call**: Another approach would be using a variable value as the name of the table to call. For example, I could start the generator by setting a theme. Let’s say the theme is randomized to be ”snake cult temple”. This would be stored in the ’theme’ variable. The generator would then use that variable value as the name of a table to call. 
+    - **Variable values specifying which table to call**: Another approach would be using a variable value as the name of the table to call. For example, I could start the generator by setting a theme. Let’s say the theme is randomized to be _snake cult temple_. This would be stored in the `theme` variable. The generator would then use that variable value as the name of a table to call. 
 
       Something like: `The villain is {%theme%#villain}` and `There is a {%theme%#trap}`. (Never mind the wrong syntax.) And just to clarify, the `%theme%` tables would be separate JSON files containing cliched elements fitting the theme, such as the villain, types of traps, decor and atmosphere details, etc.
 
-    - **Evaluating variables**: Yet another option could be evaluating the variable, so that a returned value like "{table call}" would be treated just as it was regular input. If the read variable value contains a table call, the call would be made normally, instead of just returning a string containing the table call syntax. 
+    - **Evaluating variables**: Yet another option could be evaluating the variable, so that a returned value like `{table call}` would be treated just as it was regular input. If the read variable value contains a table call, the call would be made normally, instead of just returning a string containing the table call syntax. 
 
 
 ## Nice to have 
@@ -28,13 +28,13 @@ The following issues are not essential, but would help to create more polished c
 
     - **Articles**: *The*, *A(n)*. 
 
-    - **Plural**: Just adding 's' or 'es' should cover the vast majority of cases. An external natural language library (like [Compromise](http://compromise.cool/)) would probably be required to handle the special cases, if a close to perfect solution is wanted.
+    - **Plural**: Just adding _s_ or _es_ should cover the vast majority of cases. An external natural language library (like [Compromise](http://compromise.cool/)) would probably be required to handle the special cases, if a close to perfect solution is wanted.
 
 * **More text formatting options**: These would make the output more professional and make generators better suited for integrating into blogs. See: https://github.com/open-campaign-logger/generator-library/issues/16 
 
   A really neat approach would be adding support for a limited subset of the plain old HTML formatting tags. Something like what the Stack Exchange forums support : https://meta.stackexchange.com/questions/1777/what-html-tags-are-allowed-on-stack-exchange-sites
 
-    - **Headings and subheading**: Like HTML H1, H2, etc. tags. These would be great in generators producing more output, such as a dungeon generator. 
+    - **Headings and subheading**: Like HTML `H1`, `H2`, etc. tags. These would be great in generators producing more output, such as a dungeon generator. 
 
     - **Bullet-point lists**: Some generators (such as item and stat listings) would work best as bullet point lists instead of running text. 
 

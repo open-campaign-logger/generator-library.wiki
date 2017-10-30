@@ -22,6 +22,14 @@ Lack of the following functionality is stalling the development of generators th
 
 The following issues are not essential, but would help to create more polished content: 
 
+* **Post-processing for table results**: Currently the generator output can seem a bit unfinished, as there is not an automatic way to for example capitalize the result or add a suitable article when needed. Creating parallel versions of a table, with different capitalization, is not really a workable solution. See: https://github.com/open-campaign-logger/generator-library/issues/12
+
+    - **Text case**: *UPPER CASE*, *Title Case*, *Sentence case*, *lower case*. 
+
+    - **Articles**: *The*, *A(n)*. 
+
+    - **Plural**: Just adding 's' or 'es' should cover the vast majority of cases. An external natural language library (like [Compromise](http://compromise.cool/)) would probably be required to handle the special cases, if a close to perfect solution is wanted.
+
 * **More text formatting options**: These would make the output more professional and make generators better suited for integrating into blogs. See: https://github.com/open-campaign-logger/generator-library/issues/16 
 
   A really neat approach would be adding support for a limited subset of the plain old HTML formatting tags. Something like what the Stack Exchange forums support : https://meta.stackexchange.com/questions/1777/what-html-tags-are-allowed-on-stack-exchange-sites
@@ -34,14 +42,14 @@ The following issues are not essential, but would help to create more polished c
 
     - **Horizontal line**: The HTML \<hr> tag: <hr> This would be useful for separating sections from each other in long generator output. 
 
-* **User-selectable input values**: Instead of complete randomization, the user could interactively select some parameters before rolling on the table. For example, users could select the theme before rolling on a random dungeon generator. 
-
 * **Modifiers to table rolls**: It could be useful to order table entries from "minor" to "major" - i.e. so that treasure tables, for example, would have the most common items first, and the most rare and valuable items last. This way it would be possible at a later stage to add modifiers to table "rolls". A modifier of, say, +10 would weigh the rarer end of the table and ensure that none of the cheapest trinkets would be generated. And vice versa for negative modifiers. (Minimum and maximum values should of course be capped to the lowest and highest values of the table, respectively.) See: https://github.com/open-campaign-logger/generator-library/issues/2 
 
 
 ## Wishful thinking 
 
 The following issues are something that could be useful directions to expand Campaign Logger later on, but there is no current need for them right now: 
+
+* **User-selectable input values**: Instead of complete randomization, the user could interactively select some parameters before rolling on the table. For example, users could select the theme before rolling on a random dungeon generator. 
 
 * **Table converters**: Some gamers have invested years of work creating random tables using some of the previously available tools. If Campaign Logger offered a tool for converting these tables (at least partially) to the CL syntax, this would make it easier to transfer from old tools into CL. See: https://github.com/open-campaign-logger/generator-library/issues/3 
 

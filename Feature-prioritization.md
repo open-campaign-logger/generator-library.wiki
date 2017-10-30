@@ -9,7 +9,11 @@ Lack of the following functionality is stalling the development of generators th
 
     - **Preserving variable values in inter-file calls**: Make variables work between files so that the variable values are carried over when external tables from other files are used. So that I could set a value in one generator, call another generator, and could then read that variable value in the called generator. See: https://github.com/open-campaign-logger/generator-library/issues/18 
 
-    - **Variable values specifying which table to call**: Another approach would be using a variable value as the name of the table to call. For example, I could start the generator by setting a theme. Let’s say the theme is randomized to be ”snake cult temple”. This would be stored in the ’theme’ variable. The generator would then use that variable value as the name of a table to call. Something like: "The villain is {%theme%#villain}" and ”There is a {%theme%#trap}. (Never mind the wrong syntax.) And just to clarify, the %theme% tables would be separate JSON files containing cliched elements fitting the theme, such as the villain, types of traps, decor and atmosphere details, etc.
+      One approach could be supporting both local (1 file only) and global (inter-file) variables. 
+
+    - **Variable values specifying which table to call**: Another approach would be using a variable value as the name of the table to call. For example, I could start the generator by setting a theme. Let’s say the theme is randomized to be ”snake cult temple”. This would be stored in the ’theme’ variable. The generator would then use that variable value as the name of a table to call. 
+
+      Something like: "The villain is {%theme%#villain}" and ”There is a {%theme%#trap}. (Never mind the wrong syntax.) And just to clarify, the %theme% tables would be separate JSON files containing cliched elements fitting the theme, such as the villain, types of traps, decor and atmosphere details, etc.
 
     - **Evaluating variables**: Yet another option could be evaluating the variable, so that a returned value like "{table call}" would be treated just as it was regular input. If the read variable value contains a table call, the call would be made normally, instead of just returning a string containing the table call syntax. 
 
@@ -18,7 +22,13 @@ Lack of the following functionality is stalling the development of generators th
 
 The following issues are not essential, but would help to create more polished content: 
 
-* **More text formatting options**: These would make the output more professional and make generators better suited for Userblogs. 
+* **More text formatting options**: These would make the output more professional and make generators better suited for integrating into blogs. A really neat approach would be adding support for a limited subset of the plain old HTML formatting tags. See: https://github.com/open-campaign-logger/generator-library/issues/16 
+
+    - **Headings and subheading**: Like HTML H1, H2, etc. tags. These would be great in generators producing more output, such as a dungeon generator. 
+
+    - **Bullet-point lists**: Some generators (such as item and stat listings) would work best as bullet point lists instead of running text. 
+
+    - **Different text sizes**: Especially stat blocks and footnotes would more useful if could be presented using a smaller text size. Similarly output summaries (ingresses) could use a bigger text size. Five text sizes would probably be enough (smallest, smaller, normal, bigger, biggest). 
 
 * **User-selectable input values**: Instead of complete randomization, the user could interactively select some parameters before rolling on the table. For example, users could select the theme before rolling on a random dungeon generator. 
 

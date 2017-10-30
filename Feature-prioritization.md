@@ -95,6 +95,16 @@ The following issues are something that could be useful directions to expand Cam
 
   (This would probably benefit from another way to remove an installed generator as well?)
 
+* **Stylesheet support**: In some cases it would be nice to be able to associate a stylesheet with a generator, so that I could have control over the output formatting. There are some quite nice examples at Perchance.org: 
+
+    - https://perchance.org/origin-of-species-template#edit 
+
+    - https://perchance.org/newspaper-column-template#edit 
+
+    - https://perchance.org/computer-terminal-template#edit 
+
+    - https://perchance.org/big-typography-template 
+
 * **Table converters**: Some gamers have invested years of work creating random tables using some of the previously available tools. If Campaign Logger offered a tool for converting these tables (at least partially) to the CL syntax, this would make it easier to transfer from old tools into CL. See: https://github.com/open-campaign-logger/generator-library/issues/3 
 
   Probably the most useful formats to support would be [TableSmith](http://www.mythosa.net/p/tablesmith.html), [Perchance](https://perchance.org/), [Abulafia](http://www.random-generator.com/) and [TableMaster](http://wintertreeredux.com/). For most generator software the basic syntax is quite simple, although some have advanced features (such as the TableSmith data sets and Perchance visual plugins) that would be hard if not impossible to bring in. But in most cases just converting basic tables would probably be enough. 

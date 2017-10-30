@@ -5,7 +5,7 @@ This page contains a feature wishlist for the Campaign Logger generator road map
 
 Lack of the following functionality is stalling the development of generators that are planned to be released in the near future: 
 
-* **Variable support**: Lacking variable support prevents creation of more advanced generators. These different approaches would work well together, but support for even one approach would help a lot. 
+* **Extended variable support**: Lacking variable support prevents creation of more advanced generators. These different approaches would work well together, but support for even one approach would help a lot. 
 
     - **Preserving variable values in inter-file calls**: Make variables work between files so that the variable values are carried over when external tables from other files are used. So that I could set a value in one generator, call another generator, and could then read that variable value in the called generator. See: https://github.com/open-campaign-logger/generator-library/issues/18 
 
@@ -16,6 +16,12 @@ Lack of the following functionality is stalling the development of generators th
       Something like: `The villain is {%theme%#villain}` and `There is a {%theme%#trap}`. (Never mind the wrong syntax.) And just to clarify, the `%theme%` tables would be separate JSON files containing cliched elements fitting the theme, such as the villain, types of traps, decor and atmosphere details, etc.
 
     - **Evaluating variables**: Yet another option could be evaluating the variable, so that a returned value like `{table call}` would be treated just as it was regular input. If the read variable value contains a table call, the call would be made normally, instead of just returning a string containing the table call syntax. 
+
+    - **Numerical valuables**: A variable type for numerical variables. These would enable some nice use cases, like character generators. 
+
+      Some basic math operations (at least addition and subtracting) would allow table rolls to change the situation and for example number the rooms of a generated dungeon. 
+
+    - **Testing variables**: Testing the values of string and numerical valuables would allow decision-making and branching in the generators. For example if a character's `wealth` value is less than `3`, their clothing would be rolled from the `poor` table. 
 
 
 ## Nice to have 

@@ -99,6 +99,8 @@ The following issues are something that could be useful directions to expand Cam
 
   Probably the most useful formats to support would be [TableSmith](http://www.mythosa.net/p/tablesmith.html), [Perchance](https://perchance.org/), [Abulafia](http://www.random-generator.com/) and [TableMaster](http://wintertreeredux.com/). For most generator software the basic syntax is quite simple, although some have advanced features (such as the TableSmith data sets and Perchance visual plugins) that would be hard if not impossible to bring in. But in most cases just converting basic tables would probably be enough. 
 
+  One additional converter could be interactive: Let the user enter the table in a simple format and have the tool convert it into fullfledged JSON. See: https://plus.google.com/u/0/+EVesala/posts/ECjnPFLZSSM 
+
 
 # Logger wishlist 
 

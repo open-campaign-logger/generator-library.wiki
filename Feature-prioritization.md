@@ -13,11 +13,9 @@ Lack of the following functionality is stalling the development of generators th
 
       One approach could be supporting both local (1 file only) and global (inter-file) variables. 
 
-    - **Variable values specifying which table to call**: Another approach would be using a variable value as the name of the table to call. For example, I could start the generator by setting a motif. Let’s say the motif is randomized to be _snake cult temple_. This would be stored in the `motif` variable. The generator would then use that variable value as the name of a table to call. 
+    - **Variable values specifying which table to call**: A variable value could be used as the name of the table (or subtable) to call (meaning that returned table call value like `{table call}` would be treated just as it was regular input), instead of just returning a string containing the table call syntax. 
 
-      Something like: `The villain is {%motif%#villain}` and `There is a {%motif%#trap}`. (Never mind the wrong syntax.) And just to clarify, the `%motif%` tables would be separate JSON files containing cliched elements fitting the motif, such as the villain, types of traps, decor and atmosphere details, etc.
-
-    - **Evaluating string variables**: Yet another option could be evaluating string variables, so that a returned value like `{table call}` would be treated just as it was regular input. If the read variable value contains a table call, the call would be made normally, instead of just returning a string containing the table call syntax. 
+      For example, I could start a dungeon generator by setting a motif. Let’s say the motif is randomized to be _snake cult temple_. This would be stored in the `motif` variable. The generator would then use that variable value as the name of a table to call. Something like: `The villain is {%motif%#villain}` and `There is a {%motif%#trap}`. (Never mind the wrong syntax.) And just to clarify, the `%motif%` tables would be separate JSON files containing cliched elements fitting the motif, such as the villain, types of traps, decor and atmosphere details, etc.
 
     - **Numerical valuables**: A variable type for numerical variables. These would enable some nice use cases, like character generators. 
 

@@ -17,13 +17,13 @@ Lack of the following functionality is stalling the development of generators th
 
       Something like: `The villain is {%motif%#villain}` and `There is a {%motif%#trap}`. (Never mind the wrong syntax.) And just to clarify, the `%motif%` tables would be separate JSON files containing cliched elements fitting the motif, such as the villain, types of traps, decor and atmosphere details, etc.
 
-    - **Evaluating variables**: Yet another option could be evaluating the variable, so that a returned value like `{table call}` would be treated just as it was regular input. If the read variable value contains a table call, the call would be made normally, instead of just returning a string containing the table call syntax. 
+    - **Evaluating string variables**: Yet another option could be evaluating string variables, so that a returned value like `{table call}` would be treated just as it was regular input. If the read variable value contains a table call, the call would be made normally, instead of just returning a string containing the table call syntax. 
 
     - **Numerical valuables**: A variable type for numerical variables. These would enable some nice use cases, like character generators. 
 
       Some basic math operations (at least addition and subtracting) would allow table rolls to change the situation and for example number the rooms of a generated dungeon. 
 
-    - **Evaluating variables**: Testing the values of string and numerical valuables would allow decision-making and branching in the generators. For example if a character's `wealth` value is less than `3`, their clothing would be rolled from the `poor` table. 
+    - **Evaluating numerical variables**: Testing the values of string and numerical valuables would allow decision-making and branching in the generators. For example if a character's `wealth` value is less than `3`, their clothing would be rolled from the `poor` table. 
 
       Similarly for strings, the generator could test for example if the value of the `species` variable is, say, `human` and if true, call the specified table. 
 

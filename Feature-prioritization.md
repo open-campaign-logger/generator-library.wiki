@@ -25,7 +25,7 @@ Lack of the following functionality is stalling the development of generators th
 
       Similarly for strings, the generator could test for example if the value of the `species` variable is, say, `human` and if true, call the specified table. 
 
-    - **Storing values into variables**: The value of a variables (both string and numerical) could be set based on table calls or dice rolls. Something like `{var:name}={random name}` or `{var:treasurevalue}={dice:10d100}`. Classic use cases would be character and treasure value generation. 
+    - **Storing values into variables**: The value of a variables (both string and numerical) could be set based on table calls or dice rolls. Something like `{var:allyname}={random name}` or `{var:treasurevalue}={dice:10d100}`. Classic use cases would be character and treasure value generation. 
 
     - **Concatenating string variables**: Many of my generators contain terms that may not be familiar to the reader, or otherwise would benefit from a bit longer explanation. For now I have included the explanations in parenthesis (like this), but with longer generator output this can become cumbersome (as one might expect) especially if multiple explanations are included (in the same `resultPattern`) (like this).
 

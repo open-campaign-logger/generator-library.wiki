@@ -89,6 +89,8 @@ The following issues are something that could be useful directions to expand Cam
 
     - **Table of contents**: When analyzing a complex table, it would be useful to be able to produce a 'table of contents' listing all the tables in the generator. 
 
+    - **Runtime debugger**: Some of the more cryptic errors could be easier to catch, if there was a way to dump all the current variable values when the generator is running. 
+
     This is of course a bit of a luxury feature and separate from the core Campaign Logger functionality, but would also make an easily outsourced task for a keen developer. 
 
 * **Load button for generators**: The logger user interface could also have Load button for generators in addition to the text field for pasting the JSON lines? Selecting (multiple?) files from a Load dialog would be much faster than copying the file contents manually, one at a time. 

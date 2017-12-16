@@ -4,4 +4,4 @@ For documentation on other Campaign Logger topics, please refer to the Campaign 
 
 Campaign Logger random table generator files are written using the [[JSON]] (JavaScript Object Notation) syntax.
 
-* [[Crash Course]]
+* [Generator Guide](https://github.com/open-campaign-logger/generator-library/blob/master/GeneratorGuide.md)
